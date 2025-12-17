@@ -1,0 +1,27 @@
+.mainСontainer {
+
+
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+}
+
+.block1 {
+    width: 70%;
+
+
+}
+
+.block1_img{
+    width: 100%;
+}
+
+.block2 {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    margin-left: 10px;
+    gap: 20px;
+
+}

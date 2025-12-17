@@ -1,0 +1,42 @@
+// .burger_menu{
+
+// }
+
+.burger_menu_container {
+    position: relative;
+}
+
+
+.burger_icon {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.burger_icon2 {
+    font-size: 15px;
+    cursor: pointer;
+    color: #dddcdc;
+
+
+}
+
+.burger_menu {
+    display: none;
+    position: absolute;
+    right: 0;
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+    flex-direction: column;
+    gap: 10px;
+
+    a {
+        text-decoration: none;
+        color: #333;
+    }
+}
+
+/* Показываем, когда open */
+.burger_menu.open {
+    display: flex;
+}
